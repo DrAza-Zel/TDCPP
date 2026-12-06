@@ -1,8 +1,8 @@
-#include "GaussianGenerator.h"
-#include "SinWaveGenerator.h"
-#include "StepGenerator.h"
-#include "TimeSeriesDataset.h"
-#include "KNN.h"
+#include "headers/sin.h"
+#include "headers/stp.h"
+#include "headers/gau.h"
+#include "headers/tsdata.h"
+#include "headers/KNN.h"
 #include <iostream>
 #include <vector>
 

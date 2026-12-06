@@ -1,5 +1,5 @@
 #include <cmath>
-#include "sin.h"
+#include "headers/sin.h"
 SinWaveGenerator::SinWaveGenerator(){
     A = 1;
     w = 1;

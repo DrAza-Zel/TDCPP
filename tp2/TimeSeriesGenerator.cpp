@@ -1,5 +1,5 @@
 
-#include "TimeSeriesGenerator.h"
+#include "headers/TimeSeriesGenerator.h"
 #include <iostream>
 
 TimeSeriesGenerator::TimeSeriesGenerator() {seed = 0;}

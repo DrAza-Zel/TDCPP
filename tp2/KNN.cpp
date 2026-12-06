@@ -1,5 +1,5 @@
-#include "KNN.h"
-#include "distance.h"
+#include "headers/KNN.h"
+#include "headers/Distance.h"
 #include <algorithm>
 #include <map>
 #include <utility>

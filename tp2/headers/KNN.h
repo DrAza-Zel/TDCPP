@@ -2,7 +2,7 @@
 #define KNN_H
 #include <string>
 #include <vector>
-#include "TimeSeriesDataset.h"
+#include "tsdata.h"
 class KNN {
 private:
     int k;

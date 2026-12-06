@@ -1,5 +1,5 @@
 
-#include "TimeSeriesDataset.h"
+#include "headers/tsdata.h"
 #include <cmath>
 
 TimeSeriesDataset::TimeSeriesDataset(bool normalize, bool train) {

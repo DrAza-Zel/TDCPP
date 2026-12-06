@@ -1,5 +1,5 @@
 
-#include "gau.h"
+#include "headers/gau.h"
 #include <cmath>
 #include <cstdlib>
 

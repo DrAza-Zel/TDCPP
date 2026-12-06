@@ -1,4 +1,4 @@
-#include "StepGenerator.h"
+#include "headers/stp.h"
 #include <vector>
 #include <cstdlib>
 
